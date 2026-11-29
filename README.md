@@ -1,6 +1,8 @@
 # Sunday 29 November 2026: 17 dated stories, 4 regions, UTC timeline, map and date check — Spain votes, Hormuz mine claim, Taiwan final count
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![rank](https://make.fun/badge/news-image-20261129/kanbara12/news-image-20261129-entry-kanbara12/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/kanbara12/news-image-20261129-entry-kanbara12/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One broadsheet page that sums up Sunday 29 November 2026: Spain votes in a
 snap election, Iran claims two tankers were mined off Hormuz, and Taiwan's
